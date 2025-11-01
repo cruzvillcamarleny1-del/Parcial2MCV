@@ -1,0 +1,12 @@
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\bin\Debug\CadParcial2MCV.dll.config
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\bin\Debug\CadParcial2MCV.dll
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\bin\Debug\CadParcial2MCV.pdb
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\bin\Debug\EntityFramework.dll
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\bin\Debug\EntityFramework.SqlServer.dll
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\bin\Debug\EntityFramework.xml
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\bin\Debug\EntityFramework.SqlServer.xml
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\obj\Debug\CadParcial2MCV.csproj.AssemblyReference.cache
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\obj\Debug\CadParcial2MCV.csproj.CoreCompileInputs.cache
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\obj\Debug\CadParci.DAF9C7F6.Up2Date
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\obj\Debug\CadParcial2MCV.dll
+G:\PROGRAMACION\MARLE LAB\Parcial2MCV\Parcial2MCV\CadParcial2MCV\obj\Debug\CadParcial2MCV.pdb

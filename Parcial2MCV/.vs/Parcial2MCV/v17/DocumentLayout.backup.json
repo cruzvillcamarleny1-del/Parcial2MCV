@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|g:\\programacion\\marle lab\\parcial2mcv\\parcial2mcv\\cpparcial2mcv\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|solutionrelative:cpparcial2mcv\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33724211-1A14-47EC-B7A0-1BF55222BE6C}|ClnParcial2MCV\\ClnParcial2MCV.csproj|g:\\programacion\\marle lab\\parcial2mcv\\parcial2mcv\\clnparcial2mcv\\canalcln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33724211-1A14-47EC-B7A0-1BF55222BE6C}|ClnParcial2MCV\\ClnParcial2MCV.csproj|solutionrelative:clnparcial2mcv\\canalcln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|g:\\programacion\\marle lab\\parcial2mcv\\parcial2mcv\\cpparcial2mcv\\programa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|solutionrelative:cpparcial2mcv\\programa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|g:\\programacion\\marle lab\\parcial2mcv\\parcial2mcv\\cpparcial2mcv\\programa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|solutionrelative:cpparcial2mcv\\programa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|g:\\programacion\\marle lab\\parcial2mcv\\parcial2mcv\\cpparcial2mcv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|solutionrelative:cpparcial2mcv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|g:\\programacion\\marle lab\\parcial2mcv\\parcial2mcv\\cpparcial2mcv\\programa.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD4513C7-65AF-4EBD-8CD4-6090D4AE0E11}|CpParcial2MCV\\CpParcial2MCV.csproj|solutionrelative:cpparcial2mcv\\programa.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33724211-1A14-47EC-B7A0-1BF55222BE6C}|ClnParcial2MCV\\ClnParcial2MCV.csproj|g:\\programacion\\marle lab\\parcial2mcv\\parcial2mcv\\clnparcial2mcv\\programacln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33724211-1A14-47EC-B7A0-1BF55222BE6C}|ClnParcial2MCV\\ClnParcial2MCV.csproj|solutionrelative:clnparcial2mcv\\programacln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB6048B7-FDD8-4381-AFBD-78E0DE3F620E}|CadParcial2MCV\\CadParcial2MCV.csproj|g:\\programacion\\marle lab\\parcial2mcv\\parcial2mcv\\cadparcial2mcv\\modelo.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{CB6048B7-FDD8-4381-AFBD-78E0DE3F620E}|CadParcial2MCV\\CadParcial2MCV.csproj|solutionrelative:cadparcial2mcv\\modelo.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\App.config",
+              "RelativeDocumentMoniker": "CpParcial2MCV\\App.config",
+              "ToolTip": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\App.config",
+              "RelativeToolTip": "CpParcial2MCV\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-01T03:24:37.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Programa.cs",
+              "DocumentMoniker": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\Programa.cs",
+              "RelativeDocumentMoniker": "CpParcial2MCV\\Programa.cs",
+              "ToolTip": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\Programa.cs",
+              "RelativeToolTip": "CpParcial2MCV\\Programa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T03:12:32.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Programa.cs [Dise\u00F1o]",
+              "DocumentMoniker": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\Programa.cs",
+              "RelativeDocumentMoniker": "CpParcial2MCV\\Programa.cs",
+              "ToolTip": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\Programa.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CpParcial2MCV\\Programa.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T03:08:07.791Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProgramaCln.cs",
+              "DocumentMoniker": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\ClnParcial2MCV\\ProgramaCln.cs",
+              "RelativeDocumentMoniker": "ClnParcial2MCV\\ProgramaCln.cs",
+              "ToolTip": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\ClnParcial2MCV\\ProgramaCln.cs",
+              "RelativeToolTip": "ClnParcial2MCV\\ProgramaCln.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T03:03:54.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CanalCln.cs",
+              "DocumentMoniker": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\ClnParcial2MCV\\CanalCln.cs",
+              "RelativeDocumentMoniker": "ClnParcial2MCV\\CanalCln.cs",
+              "ToolTip": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\ClnParcial2MCV\\CanalCln.cs",
+              "RelativeToolTip": "ClnParcial2MCV\\CanalCln.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T03:03:43.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\Program.cs",
+              "RelativeDocumentMoniker": "CpParcial2MCV\\Program.cs",
+              "ToolTip": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\Program.cs",
+              "RelativeToolTip": "CpParcial2MCV\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T03:16:03.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Programa.Designer.cs",
+              "DocumentMoniker": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\Programa.Designer.cs",
+              "RelativeDocumentMoniker": "CpParcial2MCV\\Programa.Designer.cs",
+              "ToolTip": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CpParcial2MCV\\Programa.Designer.cs",
+              "RelativeToolTip": "CpParcial2MCV\\Programa.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsBAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T03:20:00.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Modelo.edmx [Diagram1]",
+              "DocumentMoniker": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CadParcial2MCV\\Modelo.edmx",
+              "RelativeDocumentMoniker": "CadParcial2MCV\\Modelo.edmx",
+              "ToolTip": "G:\\PROGRAMACION\\MARLE LAB\\Parcial2MCV\\Parcial2MCV\\CadParcial2MCV\\Modelo.edmx [Diagram1]",
+              "RelativeToolTip": "CadParcial2MCV\\Modelo.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-01T03:02:46.558Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
