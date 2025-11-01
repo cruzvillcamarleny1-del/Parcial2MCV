@@ -16,6 +16,7 @@ namespace CadParcial2MCV
     {
         public int id { get; set; }
         public int idCanal { get; set; }
+        public int idTipo { get; set; }
         public string titulo { get; set; }
         public string descripcion { get; set; }
         public Nullable<int> duracion { get; set; }
@@ -26,5 +27,6 @@ namespace CadParcial2MCV
         public short estado { get; set; }
     
         public virtual Canal Canal { get; set; }
+        public virtual Tipo Tipo { get; set; }
     }
 }

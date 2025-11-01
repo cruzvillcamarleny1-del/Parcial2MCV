@@ -22,6 +22,7 @@
           </Key>
           <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
           <Property Name="idCanal" Type="int" Nullable="false" />
+          <Property Name="idTipo" Type="int" Nullable="false" />
           <Property Name="titulo" Type="varchar" MaxLength="100" Nullable="false" />
           <Property Name="descripcion" Type="varchar" MaxLength="250" />
           <Property Name="duracion" Type="int" />
@@ -31,7 +32,17 @@
           <Property Name="fechaRegistro" Type="datetime" Nullable="false" />
           <Property Name="estado" Type="smallint" Nullable="false" />
         </EntityType>
-        <Association Name="FK__Programa__idCana__3E52440B">
+        <EntityType Name="Tipo">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombre" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="usuarioRegistro" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="fechaRegistro" Type="datetime" Nullable="false" />
+          <Property Name="estado" Type="smallint" Nullable="false" />
+        </EntityType>
+        <Association Name="FK__Programa__idCana__5629CD9C">
           <End Role="Canal" Type="Self.Canal" Multiplicity="1" />
           <End Role="Programa" Type="Self.Programa" Multiplicity="*" />
           <ReferentialConstraint>
@@ -40,6 +51,18 @@
             </Principal>
             <Dependent Role="Programa">
               <PropertyRef Name="idCanal" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Programa__idTipo__571DF1D5">
+          <End Role="Tipo" Type="Self.Tipo" Multiplicity="1" />
+          <End Role="Programa" Type="Self.Programa" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Tipo">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Programa">
+              <PropertyRef Name="idTipo" />
             </Dependent>
           </ReferentialConstraint>
         </Association>
@@ -52,8 +75,13 @@
         <EntityContainer Name="Parcial2MCVModelStoreContainer">
           <EntitySet Name="Canal" EntityType="Self.Canal" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Programa" EntityType="Self.Programa" Schema="dbo" store:Type="Tables" />
-          <AssociationSet Name="FK__Programa__idCana__3E52440B" Association="Self.FK__Programa__idCana__3E52440B">
+          <EntitySet Name="Tipo" EntityType="Self.Tipo" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__Programa__idCana__5629CD9C" Association="Self.FK__Programa__idCana__5629CD9C">
             <End Role="Canal" EntitySet="Canal" />
+            <End Role="Programa" EntitySet="Programa" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Programa__idTipo__571DF1D5" Association="Self.FK__Programa__idTipo__571DF1D5">
+            <End Role="Tipo" EntitySet="Tipo" />
             <End Role="Programa" EntitySet="Programa" />
           </AssociationSet>
         </EntityContainer>
@@ -72,7 +100,7 @@
           <Property Name="usuarioRegistro" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
           <Property Name="fechaRegistro" Type="DateTime" Nullable="false" Precision="3" />
           <Property Name="estado" Type="Int16" Nullable="false" />
-          <NavigationProperty Name="Programa" Relationship="Self.FK__Programa__idCana__3E52440B" FromRole="Canal" ToRole="Programa" />
+          <NavigationProperty Name="Programa" Relationship="Self.FK__Programa__idCana__5629CD9C" FromRole="Canal" ToRole="Programa" />
         </EntityType>
         <EntityType Name="Programa">
           <Key>
@@ -80,6 +108,7 @@
           </Key>
           <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
           <Property Name="idCanal" Type="Int32" Nullable="false" />
+          <Property Name="idTipo" Type="Int32" Nullable="false" />
           <Property Name="titulo" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
           <Property Name="descripcion" Type="String" MaxLength="250" FixedLength="false" Unicode="false" />
           <Property Name="duracion" Type="Int32" />
@@ -88,9 +117,21 @@
           <Property Name="usuarioRegistro" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
           <Property Name="fechaRegistro" Type="DateTime" Nullable="false" Precision="3" />
           <Property Name="estado" Type="Int16" Nullable="false" />
-          <NavigationProperty Name="Canal" Relationship="Self.FK__Programa__idCana__3E52440B" FromRole="Programa" ToRole="Canal" />
+          <NavigationProperty Name="Canal" Relationship="Self.FK__Programa__idCana__5629CD9C" FromRole="Programa" ToRole="Canal" />
+          <NavigationProperty Name="Tipo" Relationship="Self.FK__Programa__idTipo__571DF1D5" FromRole="Programa" ToRole="Tipo" />
         </EntityType>
-        <Association Name="FK__Programa__idCana__3E52440B">
+        <EntityType Name="Tipo">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombre" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="usuarioRegistro" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="fechaRegistro" Type="DateTime" Nullable="false" Precision="3" />
+          <Property Name="estado" Type="Int16" Nullable="false" />
+          <NavigationProperty Name="Programa" Relationship="Self.FK__Programa__idTipo__571DF1D5" FromRole="Tipo" ToRole="Programa" />
+        </EntityType>
+        <Association Name="FK__Programa__idCana__5629CD9C">
           <End Role="Canal" Type="Self.Canal" Multiplicity="1" />
           <End Role="Programa" Type="Self.Programa" Multiplicity="*" />
           <ReferentialConstraint>
@@ -102,11 +143,28 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
+        <Association Name="FK__Programa__idTipo__571DF1D5">
+          <End Role="Tipo" Type="Self.Tipo" Multiplicity="1" />
+          <End Role="Programa" Type="Self.Programa" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Tipo">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Programa">
+              <PropertyRef Name="idTipo" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
         <EntityContainer Name="Parcial2MCVEntities" annotation:LazyLoadingEnabled="true">
           <EntitySet Name="Canal" EntityType="Self.Canal" />
           <EntitySet Name="Programa" EntityType="Self.Programa" />
-          <AssociationSet Name="FK__Programa__idCana__3E52440B" Association="Self.FK__Programa__idCana__3E52440B">
+          <EntitySet Name="Tipo" EntityType="Self.Tipo" />
+          <AssociationSet Name="FK__Programa__idCana__5629CD9C" Association="Self.FK__Programa__idCana__5629CD9C">
             <End Role="Canal" EntitySet="Canal" />
+            <End Role="Programa" EntitySet="Programa" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Programa__idTipo__571DF1D5" Association="Self.FK__Programa__idTipo__571DF1D5">
+            <End Role="Tipo" EntitySet="Tipo" />
             <End Role="Programa" EntitySet="Programa" />
           </AssociationSet>
           <FunctionImport Name="paListarCanales" ReturnType="Collection(Parcial2MCVModel.paListarCanales_Result)">
@@ -132,6 +190,7 @@
           <Property Type="String" Name="productor" Nullable="true" MaxLength="100" />
           <Property Type="DateTime" Name="fechaEstreno" Nullable="true" />
           <Property Type="String" Name="Canal" Nullable="false" MaxLength="50" />
+          <Property Type="String" Name="Tipo" Nullable="false" MaxLength="50" />
           <Property Type="String" Name="usuarioRegistro" Nullable="false" MaxLength="50" />
           <Property Type="DateTime" Name="fechaRegistro" Nullable="false" Precision="23" />
           <Property Type="Int16" Name="estado" Nullable="false" />
@@ -159,11 +218,23 @@
               <MappingFragment StoreEntitySet="Programa">
                 <ScalarProperty Name="id" ColumnName="id" />
                 <ScalarProperty Name="idCanal" ColumnName="idCanal" />
+                <ScalarProperty Name="idTipo" ColumnName="idTipo" />
                 <ScalarProperty Name="titulo" ColumnName="titulo" />
                 <ScalarProperty Name="descripcion" ColumnName="descripcion" />
                 <ScalarProperty Name="duracion" ColumnName="duracion" />
                 <ScalarProperty Name="productor" ColumnName="productor" />
                 <ScalarProperty Name="fechaEstreno" ColumnName="fechaEstreno" />
+                <ScalarProperty Name="usuarioRegistro" ColumnName="usuarioRegistro" />
+                <ScalarProperty Name="fechaRegistro" ColumnName="fechaRegistro" />
+                <ScalarProperty Name="estado" ColumnName="estado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Tipo">
+            <EntityTypeMapping TypeName="Parcial2MCVModel.Tipo">
+              <MappingFragment StoreEntitySet="Tipo">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="nombre" ColumnName="nombre" />
                 <ScalarProperty Name="usuarioRegistro" ColumnName="usuarioRegistro" />
                 <ScalarProperty Name="fechaRegistro" ColumnName="fechaRegistro" />
                 <ScalarProperty Name="estado" ColumnName="estado" />
@@ -192,6 +263,7 @@
                 <ScalarProperty Name="productor" ColumnName="productor" />
                 <ScalarProperty Name="fechaEstreno" ColumnName="fechaEstreno" />
                 <ScalarProperty Name="Canal" ColumnName="Canal" />
+                <ScalarProperty Name="Tipo" ColumnName="Tipo" />
                 <ScalarProperty Name="usuarioRegistro" ColumnName="usuarioRegistro" />
                 <ScalarProperty Name="fechaRegistro" ColumnName="fechaRegistro" />
                 <ScalarProperty Name="estado" ColumnName="estado" />

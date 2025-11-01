@@ -4,10 +4,12 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="cdc1c3004cf543018aeff0fe2b06c413" Name="Diagram1">
-        <EntityTypeShape EntityType="Parcial2MCVModel.Canal" Width="1.5" PointX="0.75" PointY="1.375" IsExpanded="true" />
+      <Diagram DiagramId="3e66e62d903046dfa766758263376a9d" Name="Diagram1">
+        <EntityTypeShape EntityType="Parcial2MCVModel.Canal" Width="1.5" PointX="0.75" PointY="1.625" IsExpanded="true" />
         <EntityTypeShape EntityType="Parcial2MCVModel.Programa" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
-        <AssociationConnector Association="Parcial2MCVModel.FK__Programa__idCana__3E52440B" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="Parcial2MCVModel.Tipo" Width="1.5" PointX="0.75" PointY="5.625" IsExpanded="true" />
+        <AssociationConnector Association="Parcial2MCVModel.FK__Programa__idCana__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="Parcial2MCVModel.FK__Programa__idTipo__571DF1D5" ManuallyRouted="false" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>

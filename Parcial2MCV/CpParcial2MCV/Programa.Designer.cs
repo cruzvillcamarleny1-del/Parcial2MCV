@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmPrograma));
             this.erpTitulo = new System.Windows.Forms.ErrorProvider(this.components);
             this.erpDuracion = new System.Windows.Forms.ErrorProvider(this.components);
             this.erpDescripcion = new System.Windows.Forms.ErrorProvider(this.components);
@@ -62,6 +61,8 @@
             this.btnBuscar = new System.Windows.Forms.Button();
             this.erpfechaEstreno = new System.Windows.Forms.ErrorProvider(this.components);
             this.label1 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.cbxTipo = new System.Windows.Forms.ComboBox();
             ((System.ComponentModel.ISupportInitialize)(this.erpTitulo)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.erpDuracion)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.erpDescripcion)).BeginInit();
@@ -97,6 +98,8 @@
             // 
             // gbxDatos
             // 
+            this.gbxDatos.Controls.Add(this.cbxTipo);
+            this.gbxDatos.Controls.Add(this.label3);
             this.gbxDatos.Controls.Add(this.dtpFechaEstreno);
             this.gbxDatos.Controls.Add(this.lblfechaEstreno);
             this.gbxDatos.Controls.Add(this.txtProductor);
@@ -123,7 +126,7 @@
             // dtpFechaEstreno
             // 
             this.dtpFechaEstreno.Location = new System.Drawing.Point(508, 47);
-            this.dtpFechaEstreno.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dtpFechaEstreno.Margin = new System.Windows.Forms.Padding(4);
             this.dtpFechaEstreno.Name = "dtpFechaEstreno";
             this.dtpFechaEstreno.Size = new System.Drawing.Size(265, 22);
             this.dtpFechaEstreno.TabIndex = 18;
@@ -397,7 +400,7 @@
             // 
             // label1
             // 
-            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(32, 12);
@@ -406,6 +409,25 @@
             this.label1.TabIndex = 7;
             this.label1.Text = "Programas";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(240, 134);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(38, 16);
+            this.label3.TabIndex = 19;
+            this.label3.Text = "Tipo:";
+            // 
+            // cbxTipo
+            // 
+            this.cbxTipo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbxTipo.FormattingEnabled = true;
+            this.cbxTipo.Location = new System.Drawing.Point(297, 126);
+            this.cbxTipo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cbxTipo.Name = "cbxTipo";
+            this.cbxTipo.Size = new System.Drawing.Size(196, 24);
+            this.cbxTipo.TabIndex = 20;
             // 
             // FrmPrograma
             // 
@@ -421,7 +443,6 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pnlAcciones);
             this.ForeColor = System.Drawing.Color.Black;
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "FrmPrograma";
             this.Text = "::: Programa :::";
@@ -478,5 +499,7 @@
         private System.Windows.Forms.DateTimePicker dtpFechaEstreno;
         private System.Windows.Forms.ErrorProvider erpfechaEstreno;
         private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.ComboBox cbxTipo;
+        private System.Windows.Forms.Label label3;
     }
 }

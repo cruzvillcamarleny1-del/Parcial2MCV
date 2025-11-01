@@ -29,6 +29,7 @@ namespace CadParcial2MCV
     
         public virtual DbSet<Canal> Canal { get; set; }
         public virtual DbSet<Programa> Programa { get; set; }
+        public virtual DbSet<Tipo> Tipo { get; set; }
     
         public virtual ObjectResult<paListarCanales_Result> paListarCanales(string parametro)
         {

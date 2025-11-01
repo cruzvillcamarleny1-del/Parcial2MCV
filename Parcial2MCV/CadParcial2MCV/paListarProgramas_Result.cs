@@ -20,6 +20,7 @@ namespace CadParcial2MCV
         public string productor { get; set; }
         public Nullable<System.DateTime> fechaEstreno { get; set; }
         public string Canal { get; set; }
+        public string Tipo { get; set; }
         public string usuarioRegistro { get; set; }
         public System.DateTime fechaRegistro { get; set; }
         public short estado { get; set; }

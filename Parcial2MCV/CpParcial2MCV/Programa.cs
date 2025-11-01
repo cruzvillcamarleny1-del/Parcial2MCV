@@ -48,9 +48,19 @@ namespace CpParcial2MCV
             cbxCanal.SelectedIndex = -1;
         }
 
+        private void cargarTipo()
+        {
+            var listaTipos = TipoCln.listar();
+            cbxTipo.DataSource = listaTipos;
+            cbxTipo.DisplayMember = "nombre";
+            cbxTipo.ValueMember = "id";
+            cbxTipo.SelectedIndex = -1;
+        }
+
         private void Programa_Load(object sender, EventArgs e)
         {
             cargarCanal();
+            cargarTipo();
             Size = new Size(651, 374);
             listar();
 
